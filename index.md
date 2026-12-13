@@ -1,6 +1,13 @@
 ---
 title: 데드행 타이머 개인정보처리방침 · Dead Hang Timer Privacy Policy
+canonical_url: https://bedarun.com/legal/dead-hang-timer-privacy/
 ---
+
+<div class="notice" role="note">
+<p><strong>이 방침의 새 주소는 <a href="https://bedarun.com/legal/dead-hang-timer-privacy/">bedarun.com/legal/dead-hang-timer-privacy/</a> 입니다.</strong></p>
+<p>옛 주소(lennon78.github.io)로 들어온 링크가 그대로 열리도록 아래 문면을 그대로 두었습니다. 내용을 바꿀 때는 새 주소를 고칩니다.</p>
+<p lang="en">This page moved to <a href="https://bedarun.com/legal/dead-hang-timer-privacy/">bedarun.com/legal/dead-hang-timer-privacy/</a>. The text below is kept unchanged so existing links keep working.</p>
+</div>
 
 [한국어](#한국어) · [English](#english)
 
